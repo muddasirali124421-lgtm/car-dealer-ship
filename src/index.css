@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-luxury-black text-luxury-off-white font-sans antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10;
+  }
+
+  .glass-dark {
+    @apply bg-black/30 backdrop-blur-xl border border-white/5;
+  }
+
+  .btn-primary {
+    @apply bg-luxury-gold text-luxury-black px-8 py-4 rounded-lg font-semibold 
+           transition-all duration-300 hover:bg-luxury-gold-light hover:shadow-lg hover:shadow-luxury-gold/20
+           active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply border-2 border-luxury-gold text-luxury-gold px-8 py-4 rounded-lg font-semibold
+           transition-all duration-300 hover:bg-luxury-gold hover:text-luxury-black
+           active:scale-95;
+  }
+
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16;
+  }
+
+  .heading-xl {
+    @apply text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-display;
+  }
+
+  .heading-lg {
+    @apply text-3xl sm:text-4xl lg:text-5xl font-display;
+  }
+
+  .heading-md {
+    @apply text-2xl sm:text-3xl lg:text-4xl font-display;
+  }
+
+  .text-body {
+    @apply text-sm sm:text-base lg:text-lg text-luxury-silver leading-relaxed;
+  }
+
+  .card-luxury {
+    @apply bg-luxury-dark rounded-2xl overflow-hidden border border-white/5
+           transition-all duration-500 hover:border-luxury-gold/30;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-luxury-gold via-luxury-gold-light to-luxury-gold bg-clip-text text-transparent;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+  }
+
+  .text-shadow-lg {
+    text-shadow: 0 4px 8px rgba(0,0,0,0.5);
+  }
+}
+
